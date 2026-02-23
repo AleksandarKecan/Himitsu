@@ -5,6 +5,7 @@ body{
   align-items: center;
   justify-content: center;
   margin: 0;
+  flex-direction: column;
 }
 .scene{
   perspective:600px;
@@ -63,6 +64,8 @@ body{
   display: flex;
   gap: 20px;
   justify-content: center;
+  margin-top: 80px;
+  margin-left: -35px;
 }
 .about-button, .new-game-button{
   background: transparent;
@@ -168,7 +171,7 @@ body{
   background: #333 !important;
   pointer-events: none;
 }
-.box-easy{
+.box-easy, .box-medium, .box-hard{
   position: relative;
   transform-style: preserve-3d;
   height: 100%;
@@ -176,16 +179,20 @@ body{
   transform: rotateX(var(--rotate-x, 0deg)) rotateY(var(--rotate-y, 0deg));
   transition: transform 0.1s ease;
 }
-.easy-container{
-  width: 200px;
-  height: 200px;
+.easy-container, .medium-container, .hard-container{
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-.scene-easy{
+.scene-easy, .scene-medium, .scene-hard{
   perspective: 600px;
   height: 200px;
   width: 200px;
   position: relative;
   transform-style: preserve-3d;
+  background: transparent;
 }
 .win-modal-overlay{
   position: fixed;

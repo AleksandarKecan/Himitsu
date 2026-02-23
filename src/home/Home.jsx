@@ -15,12 +15,12 @@ function Home () {
             <>
             <div className="scene">
             <div className="box">
-            <div className="box-face front">Front</div>
-            <div className="box-face back">Back</div>
-            <div className="box-face left">Left</div>
-            <div className="box-face right">Right</div>
-            <div className="box-face top">Top</div>
-            <div className="box-face bottom">Bottom</div>
+            <div className="box-face front"></div>
+            <div className="box-face back"></div>
+            <div className="box-face left"></div>
+            <div className="box-face right"></div>
+            <div className="box-face top"></div>
+            <div className="box-face bottom"></div>
             </div>
             </div>
         <div className="home-buttons">
@@ -32,7 +32,7 @@ function Home () {
             <div className="modal-overlay" onClick={() => setShowAbout(false)}></div>
             <div className="modal">
             <button className="about-closing-button" onClick={() => setShowAbout(false)}>X</button>
-            <p>Himitsu is a traditional Japanese puzzle game inspired by secret wooden mechanisms.Players must slide hidden panels in the correct sequence to unlock the solution.Originating from Hakone, it blends craftsmanship, mystery, and logical thinking into a unique interactive challenge.</p>
+            <p>Himitsu is a traditional Japanese puzzle game inspired by secret wooden mechanisms.Players must slide hidden panels (click on sides) in the correct sequence to unlock the solution.Originating from Hakone, it blends craftsmanship, mystery, and logical thinking into a unique interactive challenge.</p>
             </div>
             </> 
         )}

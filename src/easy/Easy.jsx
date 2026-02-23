@@ -2,7 +2,6 @@ import { useState } from "react";
 import "../Style/style.css";
 
 
-
 function Easy () {
     
 const [sequence, setSequence] = useState([]);
@@ -36,12 +35,12 @@ const handleMouseUp = () => {
 };
 
     return(
-        <div className="easy-container">
-            <div className="scene-easy"
+        <div className="easy-container"
             onMouseDown={handleMouseDown}
             onMouseMove={handleMouseMove}
             onMouseUp={handleMouseUp}
             onMouseLeave={handleMouseUp}>
+            <div className="scene-easy">
                 <div className="box-easy" style={{
                     "--rotate-x": rotateX + "deg",
                     "--rotate-y": rotateY + "deg"
@@ -60,7 +59,7 @@ const handleMouseUp = () => {
                     if (isCorrect && newSequence.length === correctSequence.length) {
                         setIsOpen(true);
                     }
-                    }} >Front</div>
+                    }} ></div>
                 <div className="box-face back" onClick={ () => {
                     const newSequence = [...sequence, "back"];
                     setSequence(newSequence);
@@ -75,11 +74,11 @@ const handleMouseUp = () => {
                     if (isCorrect && newSequence.length === correctSequence.length) {
                         setIsOpen(true);
                     }
-                }}>Back</div>
-                <div className="box-face left inactive">Left</div>
-                <div className="box-face right inactive">Right</div>
-                <div className="box-face top inactive">Top</div>
-                <div className="box-face bottom inactive">Bottom</div>
+                }}></div>
+                <div className="box-face left inactive"></div>
+                <div className="box-face right inactive"></div>
+                <div className="box-face top inactive"></div>
+                <div className="box-face bottom inactive"></div>
                 </div>
             </div>
             {isOpen && (
