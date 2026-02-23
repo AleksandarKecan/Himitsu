@@ -247,3 +247,92 @@ body{
 .win-modal button:hover::after{
   width: 90%;
 }
+@media (max-width: 480px) {
+.scene, .scene-easy, .scene-medium, .scene-hard{
+    width: 150px;
+    height: 150px;
+  }
+.box-face{
+    width:150px;
+    height: 150px;
+  }
+.front {transform: rotateY(0deg) translateZ(75px);}
+.back {transform: rotateY(180deg) translateZ(75px);}
+.left {transform: rotateY(90deg) translateZ(75px);}
+.right {transform: rotateY(-90deg) translateZ(75px);}
+.top {transform: rotateY(90deg) translateZ(75px);}
+.bottom {transform: rotateY(-90deg) translateZ(75px);}
+.about-button,.new-game-button{
+    padding: 10px 20px;
+    font-size: small;
+  }
+}
+@media (min-width: 481px) and (max-width:768px) {
+.scene, .scene-easy, .scene-medium, .scene-hard{
+    width: 180px;
+    height: 180px;
+  }
+.box-face{
+    width:180px;
+    height: 180px;
+  }
+.front {transform: rotateY(0deg) translateZ(90px);}
+.back {transform: rotateY(180deg) translateZ(90px);}
+.left {transform: rotateY(90deg) translateZ(90px);}
+.right {transform: rotateY(-90deg) translateZ(90px);}
+.top {transform: rotateY(90deg) translateZ(90px);}
+.bottom {transform: rotateY(-90deg) translateZ(90px);}
+}
+@media (min-width: 769px) and (max-width:1024px) {
+.scene, .scene-easy, .scene-medium, .scene-hard{
+    width: 200px;
+    height: 200px;
+  }
+.box-face{
+    width:200px;
+    height: 200px;
+  }
+.front {transform: rotateY(0deg) translateZ(100px);}
+.back {transform: rotateY(180deg) translateZ(100px);}
+.left {transform: rotateY(90deg) translateZ(100px);}
+.right {transform: rotateY(-90deg) translateZ(100px);}
+.top {transform: rotateY(90deg) translateZ(100px);}
+.bottom {transform: rotateY(-90deg) translateZ(100px);}
+}
+@media (min-width: 1025px) and (max-width:1200px) {
+.scene, .scene-easy, .scene-medium, .scene-hard{
+    width: 220px;
+    height: 220px;
+  }
+.box-face{
+    width:220px;
+    height: 220px;
+  }
+.front {transform: rotateY(0deg) translateZ(110px);}
+.back {transform: rotateY(180deg) translateZ(110px);}
+.left {transform: rotateY(90deg) translateZ(110px);}
+.right {transform: rotateY(-90deg) translateZ(110px);}
+.top {transform: rotateY(90deg) translateZ(110px);}
+.bottom {transform: rotateY(-90deg) translateZ(110px);}
+}
+@media (min-width:1201px) {
+.scene, .scene-easy, .scene-medium, .scene-hard{
+    width: 250px;
+    height: 250px;
+  }
+.box-face{
+    width:250px;
+    height: 250px;
+  }
+.front {transform: rotateY(0deg) translateZ(125px);}
+.back {transform: rotateY(180deg) translateZ(125px);}
+.left {transform: rotateY(90deg) translateZ(125px);}
+.right {transform: rotateY(-90deg) translateZ(125px);}
+.top {transform: rotateY(90deg) translateZ(125px);}
+.bottom {transform: rotateY(-90deg) translateZ(125px);}
+
+.about-button,.new-game-button{
+    padding: 20px 40px;
+    font-size: large;
+  }
+}
